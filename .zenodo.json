@@ -1,0 +1,21 @@
+{
+  "title": "Mythen um ETCS: Fahrdynamik-Simulationen",
+  "description": "Fahrdynamik-Simulationen zum Fachbeitrag „Mythen um ETCS: Der wahre Kern liegt in der Umsetzung“ (DEINE BAHN 03/2027): Wiederanfahren nach einem Halt und Einfädeln hinter einem verspäteten ICE, ETCS Level 2 im Vergleich zur PZB 90. Enthält Modell, Annahmen und die Skripte für die Tabellen und Abbildungen des Beitrags.",
+  "upload_type": "software",
+  "license": "MIT",
+  "language": "deu",
+  "creators": [
+    {
+      "name": "Iffländer, Lukas",
+      "affiliation": "Hochschule für Technik und Wirtschaft Dresden",
+      "orcid": "0000-0002-8506-2758"
+    }
+  ],
+  "keywords": [
+    "ETCS",
+    "PZB",
+    "Zugbeeinflussung",
+    "Fahrdynamik",
+    "Simulation"
+  ]
+}

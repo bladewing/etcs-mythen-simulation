@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Bitte zitieren Sie dieses Repository und den zugehörigen Fachbeitrag."
+title: "Mythen um ETCS: Fahrdynamik-Simulationen"
+type: software
+authors:
+  - family-names: "Iffländer"
+    given-names: "Lukas"
+    affiliation: "Hochschule für Technik und Wirtschaft Dresden"
+    orcid: "https://orcid.org/0000-0002-8506-2758"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/bladewing/etcs-mythen-simulation"
+keywords:
+  - ETCS
+  - PZB
+  - Zugbeeinflussung
+  - Fahrdynamik
+  - Simulation
+abstract: "Fahrdynamik-Simulationen zum Fachbeitrag „Mythen um ETCS: Der wahre Kern liegt in der Umsetzung“ (DEINE BAHN 03/2027): Wiederanfahren nach einem Halt und Einfädeln hinter einem verspäteten ICE, ETCS Level 2 im Vergleich zur PZB 90."
