@@ -8,6 +8,11 @@ authors:
     affiliation: "Hochschule für Technik und Wirtschaft Dresden"
     orcid: "https://orcid.org/0000-0002-8506-2758"
 version: "1.0.0"
+doi: "10.5281/zenodo.25385128"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25385129"
+    description: "Version 1.0.0, Stand des Fachbeitrags"
 date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/bladewing/etcs-mythen-simulation"

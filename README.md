@@ -1,5 +1,7 @@
 # Mythen um ETCS: Fahrdynamik-Simulationen
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25385128.svg)](https://doi.org/10.5281/zenodo.25385128)
+
 Begleitmaterial zum Fachbeitrag „Mythen um ETCS: Der wahre Kern liegt in der Umsetzung“ von Lukas Iffländer (HTW Dresden) in DEINE BAHN 03/2027. Die Rechnungen gehen auf den Vortrag „Mythen um ETCS“ bei den Schienen-Tagen 2026 in Meiningen zurück.
 
 Das Repository enthält das Modell, alle Annahmen und die Skripte, mit denen die Tabellen 1 und 2 sowie die Abbildungen 2 und 3 des Beitrags entstanden sind.
@@ -63,6 +65,9 @@ Das Modell betrachtet einen einzelnen Zug auf ebener Strecke mit deterministisch
 ## Zitieren
 
 Bitte den Fachbeitrag und dieses Repository zitieren. Die Metadaten stehen in `CITATION.cff`.
+
+- Version 1.0.0 (Stand des Beitrags): https://doi.org/10.5281/zenodo.25385129
+- Alle Versionen: https://doi.org/10.5281/zenodo.25385128
 
 ## Lizenz
 
